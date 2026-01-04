@@ -1,2 +1,2 @@
-# Copeur
-Un site pour inspeter un site Web 
+un appli pour inspeter le site Web de manière efficace et sans problème 
+cette appli est open source et gratuite mais il me doit pas être utilisé pour faire le mal cette appli est consu pour permettre aux développeurs de analyser un code source grâce là leur téléphone Android 
